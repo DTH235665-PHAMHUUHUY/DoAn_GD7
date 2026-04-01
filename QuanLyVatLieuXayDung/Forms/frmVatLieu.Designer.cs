@@ -399,6 +399,7 @@
             Controls.Add(groupBox1);
             Name = "frmVatLieu";
             Text = "Vật liệu";
+            WindowState = FormWindowState.Maximized;
             Load += frmVatLieu_Load;
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();

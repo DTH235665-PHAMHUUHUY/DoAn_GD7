@@ -231,6 +231,7 @@
             IsMdiContainer = true;
             Name = "frmMain";
             Text = "Quản lý vật liệu xây dựng";
+            WindowState = FormWindowState.Maximized;
             Load += frmMain_Load;
             statusStrip.ResumeLayout(false);
             statusStrip.PerformLayout();

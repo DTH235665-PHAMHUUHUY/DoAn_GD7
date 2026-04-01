@@ -346,6 +346,7 @@
             Controls.Add(groupBox1);
             Name = "frmHoaDon_ChiTiet";
             Text = "frmHoaDon_ChiTiet";
+            WindowState = FormWindowState.Maximized;
             Load += frmHoaDon_ChiTiet_Load;
             ((System.ComponentModel.ISupportInitialize)numSoLuongBan).EndInit();
             ((System.ComponentModel.ISupportInitialize)numDonGiaBan).EndInit();

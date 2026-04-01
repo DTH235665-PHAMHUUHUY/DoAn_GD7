@@ -29,6 +29,8 @@
         private void InitializeComponent()
         {
             groupBox1 = new GroupBox();
+            btnXuat = new Button();
+            btnNhap = new Button();
             btnThoat = new Button();
             btnHuyBo = new Button();
             btnXoa = new Button();
@@ -41,8 +43,6 @@
             dgvNhaCungCap = new DataGridView();
             ID = new DataGridViewTextBoxColumn();
             TenNhaCungCap = new DataGridViewTextBoxColumn();
-            btnXuat = new Button();
-            btnNhap = new Button();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgvNhaCungCap).BeginInit();
@@ -66,6 +66,26 @@
             groupBox1.TabIndex = 4;
             groupBox1.TabStop = false;
             groupBox1.Text = "Thông tin nhà cung cấp:";
+            // 
+            // btnXuat
+            // 
+            btnXuat.Location = new Point(854, 68);
+            btnXuat.Name = "btnXuat";
+            btnXuat.Size = new Size(88, 27);
+            btnXuat.TabIndex = 37;
+            btnXuat.Text = "Xuất.....";
+            btnXuat.UseVisualStyleBackColor = true;
+            btnXuat.Click += btnXuat_Click;
+            // 
+            // btnNhap
+            // 
+            btnNhap.Location = new Point(743, 68);
+            btnNhap.Name = "btnNhap";
+            btnNhap.Size = new Size(88, 27);
+            btnNhap.TabIndex = 36;
+            btnNhap.Text = "Nhập...";
+            btnNhap.UseVisualStyleBackColor = true;
+            btnNhap.Click += btnNhap_Click;
             // 
             // btnThoat
             // 
@@ -179,26 +199,6 @@
             TenNhaCungCap.HeaderText = "Tên nhà cung cấp";
             TenNhaCungCap.Name = "TenNhaCungCap";
             // 
-            // btnXuat
-            // 
-            btnXuat.Location = new Point(854, 68);
-            btnXuat.Name = "btnXuat";
-            btnXuat.Size = new Size(88, 27);
-            btnXuat.TabIndex = 37;
-            btnXuat.Text = "Xuất.....";
-            btnXuat.UseVisualStyleBackColor = true;
-            btnXuat.Click += btnXuat_Click;
-            // 
-            // btnNhap
-            // 
-            btnNhap.Location = new Point(743, 68);
-            btnNhap.Name = "btnNhap";
-            btnNhap.Size = new Size(88, 27);
-            btnNhap.TabIndex = 36;
-            btnNhap.Text = "Nhập...";
-            btnNhap.UseVisualStyleBackColor = true;
-            btnNhap.Click += btnNhap_Click;
-            // 
             // frmNhaCungCap
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -209,6 +209,7 @@
             KeyPreview = true;
             Name = "frmNhaCungCap";
             Text = "Nhà cung cấp";
+            WindowState = FormWindowState.Maximized;
             Load += frmNhaCungCap_Load;
             KeyDown += frmNhaCungCap_KeyDown;
             groupBox1.ResumeLayout(false);

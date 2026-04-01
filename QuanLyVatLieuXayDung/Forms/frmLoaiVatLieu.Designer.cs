@@ -209,6 +209,7 @@
             KeyPreview = true;
             Name = "frmLoaiVatLieu";
             Text = "frmLoaiVatLieu";
+            WindowState = FormWindowState.Maximized;
             Load += frmLoaiVatLieu_Load;
             KeyDown += frmLoaiVatLieu_KeyDown;
             ((System.ComponentModel.ISupportInitialize)dgvLoaiVatLieu).EndInit();

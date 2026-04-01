@@ -192,6 +192,7 @@
             Controls.Add(btnLapHoaDon);
             Name = "frmHoaDon";
             Text = "frmHoaDon";
+            WindowState = FormWindowState.Maximized;
             Load += frmHoaDon_Load;
             groupBox1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)dgvHoaDon).EndInit();

@@ -357,6 +357,7 @@
             KeyPreview = true;
             Name = "frmNhanVien";
             Text = "Nhân Viên";
+            WindowState = FormWindowState.Maximized;
             Load += frmNhanVien_Load;
             KeyDown += frmNhanVien_KeyDown;
             groupBox1.ResumeLayout(false);

@@ -1,4 +1,5 @@
 ﻿using QuanLyVatLieuXayDung.Data;
+using QuanLyVatLieuXayDung.Reports;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -24,6 +25,7 @@ namespace QuanLyVatLieuXayDung.Forms
         frmNhanVien nhanVien = null;
         frmHoaDon hoaDon = null;
         frmDangNhap dangNhap = null;
+        frmThongKeSanPham thongKeSanPham = null;
         string hoVaTenNhanVien = "";
 
         public frmMain()
@@ -179,7 +181,14 @@ namespace QuanLyVatLieuXayDung.Forms
 
         private void mnuThongKeSanPham_Click(object sender, EventArgs e)
         {
-
+            if (thongKeSanPham == null || thongKeSanPham.IsDisposed)
+            {
+                thongKeSanPham = new frmThongKeSanPham();
+                thongKeSanPham.MdiParent = this;
+                thongKeSanPham.Show();
+            }
+            else
+                thongKeSanPham.Activate();
         }
 
         private void mnuThongKeDoanhThu_Click(object sender, EventArgs e)

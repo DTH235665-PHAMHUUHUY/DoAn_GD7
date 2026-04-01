@@ -274,6 +274,7 @@
             KeyPreview = true;
             Name = "frmKhachHang";
             Text = "Khách hàng";
+            WindowState = FormWindowState.Maximized;
             Load += frmKhachHang_Load;
             KeyDown += frmKhachHang_KeyDown;
             groupBox1.ResumeLayout(false);
